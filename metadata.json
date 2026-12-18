@@ -1,0 +1,6 @@
+{
+  "name": "CardGuard ML — Credit Card Fraud Detection",
+  "description": "Full-stack machine learning platform for credit card fraud detection featuring real-time transaction scoring, SMOTE class imbalance handling, multi-model evaluation, and batch CSV analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
